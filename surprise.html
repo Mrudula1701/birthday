@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Jujuu ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    overflow:hidden;
+}
+
+.wrapper{
+    position:relative;
+}
+
+.envelope{
+    width:600px;
+    height: 350px;
+    background:#ff4d88;
+    position:relative;
+    cursor:pointer;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.envelope::before{
+    content:"";
+    position:absolute;
+    top:0;
+    width:0;
+    height:0;
+    border-left:300px solid transparent;
+    border-right:300px solid transparent;
+    border-top:120px solid #ff76a8;
+    transform-origin:top;
+    transition:1s;
+}
+
+.envelope.open::before{
+    transform:rotateX(180deg);
+}
+
+.letter{
+    position:absolute;
+    width:min(90vw, 600px);
+    height:650px;
+
+    background:white;
+    left:20px;
+    top:20px;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    overflow:auto;
+
+    opacity:0;
+    transform:translateY(0);
+    transition:1s;
+    z-index:-1;
+}
+
+.letter h1{
+    color:#ff4d88;
+    margin-bottom:15px;
+    font-size:2.5rem;
+    line-height:1.2;
+}
+.letter p{
+    color:#444;
+    line-height:1.7;
+}
+
+.letter.open{
+    transform:translateY(-250px);
+    opacity:1;
+    z-index:2;
+}
+
+.timeline-title{
+    margin-top:25px;
+    margin-bottom:15px;
+    color:#ff4d88;
+}
+
+.time-card{
+    background:#ffe6ee;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:12px;
+}
+
+.time-card h3{
+    color:#ff4d88;
+    margin-bottom:5px;
+}
+
+.time-card p{
+    color:#555;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="envelope" id="envelope" onclick="openLetter()"></div>
+
+    <div class="letter" id="letter">
+
+        <h1>🌸 Hey Jujuu ❤️</h1>
+
+        <p>
+            🌸 Hey Teju,<br><br>
+
+            To my most favourite person..<br>
+Happiest birthday jujuluu💖<br>
+We started our journey as enemies aa ila english lo chepte feel ravadamledu 😮‍💨sare mana language tinglish loki vadam<br>
+I met you in our 7th class as an enemy neku andharitho bane frndship ayindi kani mana iddariki matram asalu padedi kadu edoka corner lo nuvu nanu replace chestunav ane feeling vachindi kani 8th lo ninu better ga ardam chesukovadaniki try chesa ofc appatiki kasta ardam ayyav kani malli 9th lo aa classes divison vallana malli ninu ardam chesukune chance dorakaledu 10th lo ite asalu yelanti hopes kuda levu anuko😅kani proper ga manam I mean nenu ninu ardam chesukovadam start chesindi mana inter lo aa narayana clg nuvu AZ nenu NAZ classes edo rendu different countries lo unatu feel ayyevaalam😅
+Starting lo nenu kotha frnds tho busy ga una nuvu nakosam patience tho undedanivi ipati taluchukunte navvostundi naku kani epudite naku marks takkuva vachayi ani nuvu feel ayyavo appati nunchi mana story maripoyindi that's when I truly got to know you🥺
+Apudu ninu ardam chesukoni chala manchi pani chesa anipistadi naku lekapote I would really miss a person who will be very happy for me even in my smallest achievements,who will incredibly support me all the time,who will always be proud of me,who believes me more than anyone,who cares for me the most,abbo ila chepali ante chalane untayi...
+Kani okati matram nijam juju na life lo nelanti frnd ni nenu eppatiki techukolenu.
+Ipatiki nenu andhariki chepta nenu marks techukoledu ani teju feel ayindi alanti frnd naku epatiki dorakadu ani 
+I really feel so blessed and lucky to have you by my side most of the time🥰😚
+Manam matladukuna lekapoyina eppatiki naku prblms vaste 1st react ayye person nuve nenu edina news chepina 1st happy ga feel ayye person kuda nuve😊<br>
+I love you so much jujuuu❤️<br>
+I am missing you soo muchhh🥺<br>
+I hope we will meet soonnnnnn<br>
+Lots and lots of love💕 <br>
+Wishing you lots of luck🤞🏻<br>
+Thanks for becoming from my most enemy to my most loved frnddd❤️❤️<br>
+And i hope epatiki ninu juju or jujulu ani piliche right naku matrame untundi😅<br>
+You will forever be my jujuluuu😘<br>
+And thank you so much for everything you did to me till noww😚<br>
+
+            🎂 Happy Birthday once again dearrr❤️
+        </p>
+
+        <h2 class="timeline-title">✨ Our Story ✨</h2>
+
+        <div class="time-card">
+            <h3>😅 7th Class</h3>
+            <p>We met as enemies.</p>
+        </div>
+
+        <div class="time-card">
+            <h3>🌸 8th Class</h3>
+            <p>Started understanding each other better.</p>
+        </div>
+
+        <div class="time-card">
+            <h3>😔 9th Class</h3>
+            <p>Different divisions, fewer chances to talk.</p>
+        </div>
+
+        <div class="time-card">
+            <h3>❤️ Inter</h3>
+            <p>From classmates to one of the most important people in my life.</p>
+        </div>
+
+        <div class="time-card">
+            <h3>🎂 Today</h3>
+            <p>My favourite person. My Jujuu ❤️</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function openLetter(){
+
+    document.getElementById("envelope").classList.add("open");
+
+    document.getElementById("letter").classList.add("open");
+
+}
+
+</script>
+
+</body>
+</html>
